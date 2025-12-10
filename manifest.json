@@ -1,0 +1,23 @@
+{
+  "name": "3-Field Tamil Image Generator",
+  "short_name": "TamilIMG",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "description": "Create beautiful Tamil text images with custom fonts and themes.",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
