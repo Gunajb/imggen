@@ -4,7 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>3-Field Tamil Image Generator</title>
-    <link rel="manifest" href="manifest.json">
+    
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ffffff">
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
 
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -69,7 +77,7 @@
             <!-- Title Section -->
             <div class="form-group">
                 <label for="title">Title (தலைப்பு)</label>
-                <input type="text" id="title" placeholder="தலைப்பு இங்கே உள்ளிடவும்" value="படைப்பாற்றலின் சக்தி">
+                <input type="text" id="title" placeholder="தலைப்பு இங்கே உள்ளிடவும்" value="">
                 
                 <div class="font-size-control">
                     <label for="titleFontSize">Font Size:</label>
@@ -87,11 +95,7 @@
             <!-- Content Section with Enhanced Controls -->
             <div class="form-group control-group">
                 <label for="content">Content (உள்ளடக்கம்)</label>
-                <textarea id="content" placeholder="உங்கள் உள்ளடக்கத்தை இங்கே உள்ளிடவும்">படைப்பாற்றல் என்பது புதிய யோசனைகள், கருத்துகள் அல்லது தொடர்புகளை உருவாக்கும் திறன் ஆகும்.
-
-இது பெட்டிக்கு வெளியே சிந்தித்தல் மற்றும் பிரச்சினைகளை புதிய கோணங்களில் அணுகுதல் ஆகியவற்றை உள்ளடக்கியது.
-
-படைப்பாற்றல் கலைகளுக்கு மட்டுமே வரையறுக்கப்பட்டதல்ல; இது அறிவியல், வணிகம் மற்றும் தொழில்நுட்பம் உள்ளிட்ட அனைத்துத் துறைகளிலும் அவசியமானது.</textarea>
+                <textarea id="content" placeholder="உங்கள் உள்ளடக்கத்தை இங்கே உள்ளிடவும்"></textarea>
                 
                 <!-- Content Font Size Control -->
                 <div class="toggle-control">
@@ -131,7 +135,7 @@
             <!-- Author Section -->
             <div class="form-group">
                 <label for="author">Author (ஆசிரியர்)</label>
-                <input type="text" id="author" placeholder="ஆசிரியர் பெயரை உள்ளிடவும்" value="ஜேன் ஸ்மித்">
+                <input type="text" id="author" placeholder="ஆசிரியர் பெயரை உள்ளிடவும்" value="">
                 
                 <div class="font-size-control">
                     <label for="authorFontSize">Font Size:</label>
@@ -199,10 +203,6 @@
     </div>
 
 <script>
-
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("service-worker.js");
-}
 
 // DOM Elements
 const titleInput = document.getElementById('title');
@@ -594,4 +594,3 @@ generateImage();
 </script>
 </body>
 </html>
-
